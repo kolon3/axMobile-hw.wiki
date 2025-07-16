@@ -1,0 +1,1 @@
+- storage: https://www.digikey.com/en/products/detail/delkin-devices-inc/EM64VSUKN-BA000-2/16357652
