@@ -8,3 +8,5 @@
 - proximity sensor: ~~https://www.alibaba.com/product-detail/VCNL4020-VCM2305A-VCNL4200-VCNL4100-VCNL4040-VCNL3040_1601504891735.html~~ https://jlcpcb.com/partdetail/Mysentech-MC12T/C7472378
 - dac/adc/amp: https://lcsc.com/product-detail/Audio-Interface-ICs_Cirrus-Logic-WM8904ECS-R_C2651829.html?s_z=n_WM8904
 - ram: https://lcsc.com/product-detail/DDR-SDRAM_Rayson-RS1G32LX4D4BNR-53BT_C22435299.html?s_z=n_lpddr4
+- RTC:
+- BT+WiFi: https://lcsc.com/product-detail/WiFi-Modules_Intel-Altera-AX200-NGWG-NV_C22421038.html
