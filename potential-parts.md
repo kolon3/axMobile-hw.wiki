@@ -3,8 +3,8 @@
   - 720p 6 inch lcd: https://www.alibaba.com/product-detail/6-0-Inch-Lcd-Display-6_1601044258688.html
   - 1080p 5.5 inch oled: https://www.alibaba.com/product-detail/High-Brightness-5-5-Inch-1080_1601068298217.html
   - 1080x2160 6 inch oled: https://www.alibaba.com/product-detail/6-Inch-1080-2160-AMOLED-Oncell_1601340137078.html
-- usb 3 host controller: https://jlcpcb.com/partdetail/RENESAS-UPD720210K8_BAFA/C2982859
-- usb 2 host controller: https://jlcpcb.com/partdetail/WCH_Jiangsu_Qin_Heng-CH334P/C5373042
+- usb 3 hub controller: https://jlcpcb.com/partdetail/RENESAS-UPD720210K8_BAFA/C2982859
+- usb 2 hub controller: https://jlcpcb.com/partdetail/WCH_Jiangsu_Qin_Heng-CH334P/C5373042
 - proximity sensor: ~~https://www.alibaba.com/product-detail/VCNL4020-VCM2305A-VCNL4200-VCNL4100-VCNL4040-VCNL3040_1601504891735.html~~ https://jlcpcb.com/partdetail/Mysentech-MC12T/C7472378
 - dac/adc/amp: https://lcsc.com/product-detail/Audio-Interface-ICs_Cirrus-Logic-WM8904ECS-R_C2651829.html?s_z=n_WM8904
 - ram: https://lcsc.com/product-detail/DDR-SDRAM_Rayson-RS1G32LX4D4BNR-53BT_C22435299.html?s_z=n_lpddr4
