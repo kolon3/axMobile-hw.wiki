@@ -10,3 +10,4 @@
 - ram: https://jlcpcb.com/partdetail/Samsung-K4UBE3D4AAMGCL/C2920257
 - RTC: can just use the RK809 for that
 - BT+WiFi: https://jlcpcb.com/partdetail/Quectel-FC80A_WIFI_5/C2977802
+- mic(s): https://jlcpcb.com/partdetail/TDKInvenSense-ICS43434/C5656610
