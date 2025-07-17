@@ -1,4 +1,4 @@
-- storage: https://www.digikey.com/en/products/detail/delkin-devices-inc/EM64VSUKN-BA000-2/16357652
+- storage: https://jlcpcb.com/partdetail/MicronTech-MTFC64GAXAUEAWT/C17591781
 - displays:
   - 720p 6 inch lcd: https://www.alibaba.com/product-detail/6-0-Inch-Lcd-Display-6_1601044258688.html
   - 1080p 5.5 inch oled: https://www.alibaba.com/product-detail/High-Brightness-5-5-Inch-1080_1601068298217.html
