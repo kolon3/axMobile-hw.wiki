@@ -1,1 +1,7 @@
 - storage: https://www.digikey.com/en/products/detail/delkin-devices-inc/EM64VSUKN-BA000-2/16357652
+- displays:
+  - 720p 6 inch lcd: https://www.alibaba.com/product-detail/6-0-Inch-Lcd-Display-6_1601044258688.html
+  - 1080p 5.5 inch oled: https://www.alibaba.com/product-detail/High-Brightness-5-5-Inch-1080_1601068298217.html
+  - 1080x2160 6 inch oled: https://www.alibaba.com/product-detail/6-Inch-1080-2160-AMOLED-Oncell_1601340137078.html
+- usb 3 host controller: https://www.alibaba.com/product-detail/New-Original-CYUSB3014-BZXI-Usb3-0_1601511849978.html
+- usb 2 host controller: https://www.alibaba.com/product-detail/New-Original-GL850G-HHY22-Integrated-Circuit_1601516483043.html
