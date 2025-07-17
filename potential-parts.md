@@ -6,7 +6,7 @@
 - usb 3 hub controller: https://jlcpcb.com/partdetail/RENESAS-UPD720210K8_BAFA/C2982859
 - usb 2 hub controller: https://jlcpcb.com/partdetail/WCH_Jiangsu_Qin_Heng-CH334P/C5373042
 - proximity sensor: https://jlcpcb.com/partdetail/Mysentech-MC12T/C7472378
-- dac/adc/amp: https://lcsc.com/product-detail/Audio-Interface-ICs_Cirrus-Logic-WM8904ECS-R_C2651829.html?s_z=n_WM8904
+- dac/adc/amp: https://jlcpcb.com/partdetail/CirrusLogic-WM8904CGEFLRV/C323845
 - ram: https://jlcpcb.com/partdetail/Samsung-K4UBE3D4AAMGCL/C2920257
 - RTC:
 - BT+WiFi: https://jlcpcb.com/partdetail/Quectel-FC80A_WIFI_5/C2977802
