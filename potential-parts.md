@@ -5,3 +5,4 @@
   - 1080x2160 6 inch oled: https://www.alibaba.com/product-detail/6-Inch-1080-2160-AMOLED-Oncell_1601340137078.html
 - usb 3 host controller: https://www.alibaba.com/product-detail/New-Original-CYUSB3014-BZXI-Usb3-0_1601511849978.html
 - usb 2 host controller: https://www.alibaba.com/product-detail/New-Original-GL850G-HHY22-Integrated-Circuit_1601516483043.html
+- proximity sensor: https://www.alibaba.com/product-detail/VCNL4020-VCM2305A-VCNL4200-VCNL4100-VCNL4040-VCNL3040_1601504891735.html
