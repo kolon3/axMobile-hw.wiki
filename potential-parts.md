@@ -8,5 +8,5 @@
 - proximity sensor: https://jlcpcb.com/partdetail/Mysentech-MC12T/C7472378
 - dac/adc/amp: https://jlcpcb.com/partdetail/CirrusLogic-WM8904CGEFLRV/C323845
 - ram: https://jlcpcb.com/partdetail/Samsung-K4UBE3D4AAMGCL/C2920257
-- RTC:
+- RTC: can just use the RK809 for that
 - BT+WiFi: https://jlcpcb.com/partdetail/Quectel-FC80A_WIFI_5/C2977802
