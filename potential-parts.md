@@ -12,4 +12,5 @@
 - BT+WiFi: https://jlcpcb.com/partdetail/Quectel-FC80A_WIFI_5/C2977802
 - mic(s): https://jlcpcb.com/partdetail/TDKInvenSense-ICS43434/C5656610
 - cellular modem:
-- GPS:
+- GPS (it might be possible to get one as part of a cellular module):
+- USB-C port: https://jlcpcb.com/partdetail/SHOUHAN-TYPEC16PIN/C393939
