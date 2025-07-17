@@ -9,4 +9,4 @@
 - dac/adc/amp: https://lcsc.com/product-detail/Audio-Interface-ICs_Cirrus-Logic-WM8904ECS-R_C2651829.html?s_z=n_WM8904
 - ram: https://lcsc.com/product-detail/DDR-SDRAM_Rayson-RS1G32LX4D4BNR-53BT_C22435299.html?s_z=n_lpddr4
 - RTC:
-- BT+WiFi: https://lcsc.com/product-detail/WiFi-Modules_Intel-Altera-AX200-NGWG-NV_C22421038.html
+- BT+WiFi: https://jlcpcb.com/partdetail/Quectel-FC80A_WIFI_5/C2977802
