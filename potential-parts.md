@@ -16,3 +16,4 @@
 - USB-C port: https://jlcpcb.com/partdetail/SHOUHAN-TYPEC16PIN/C393939
 - Accelerometer/rotation sensor:
 - usb mux switch for DP alt mode: https://www.ti.com/lit/ds/symlink/tmuxhs4446.pdf
+- camera: https://www.raspberrypi.com/news/available-now-from-15-raspberry-pi-camera-module-3-sensor-assemblies
