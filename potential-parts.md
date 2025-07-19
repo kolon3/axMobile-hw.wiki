@@ -14,3 +14,5 @@
 - cellular modem:
 - GPS (it might be possible to get one as part of a cellular module):
 - USB-C port: https://jlcpcb.com/partdetail/SHOUHAN-TYPEC16PIN/C393939
+- Accelerometer/rotation sensor:
+- usb mux switch for DP alt mode: https://www.ti.com/lit/ds/symlink/tmuxhs4446.pdf
