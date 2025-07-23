@@ -7,7 +7,7 @@
 - usb 2 hub controller: https://jlcpcb.com/partdetail/WCH_Jiangsu_Qin_Heng-CH334P/C5373042
 - proximity sensor: https://jlcpcb.com/partdetail/Mysentech-MC12T/C7472378
 - dac/adc/amp: https://jlcpcb.com/partdetail/CirrusLogic-WM8904CGEFLRV/C323845
-- ram: https://jlcpcb.com/partdetail/Samsung-K4UBE3D4AAMGCL/C2920257
+- ram: (out of stock, needs to be swapped out) https://jlcpcb.com/partdetail/Samsung-K4UBE3D4AAMGCL/C2920257
 - RTC: can just use the RK809 for that
 - BT+WiFi: https://jlcpcb.com/partdetail/Quectel-FC80A_WIFI_5/C2977802
 - mic(s): https://jlcpcb.com/partdetail/TDKInvenSense-ICS43434/C5656610
