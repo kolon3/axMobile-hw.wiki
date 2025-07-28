@@ -5,3 +5,4 @@ resources
 - image thing: https://www.cnx-software.com/wp-content/uploads/2020/12/RK3566-vs-RK3568-1536x609.jpg.webp
 - postmarketos: https://wiki.postmarketos.org/wiki/Rockchip_RK3566/RK3568
 - hardware design guide: https://dl.xkwy2018.com/downloads/RK3568/RK356X/Hardware/Rockchip_RK3568_Hardware_Design_Guide_V1.2_EN.pdf
+- useful info about usb-c alt modes: https://hackaday.com/2023/01/17/all-about-usb-c-high-speed-interfaces/
